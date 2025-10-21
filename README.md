@@ -1,6 +1,6 @@
 # HTML Parsing by IGR0T
 
-![Demonstração do Script](./2de0928a-23cc-448c-a99c-556b2183ef72.png)
+
 
 Este script Bash foi desenvolvido para **extrair URLs de páginas HTML e resolver seus endereços IP**, exibindo os resultados de forma organizada em tabela.
 
@@ -29,5 +29,6 @@ chmod +x htmlparsing.sh
 
 ./htmlparsing.sh https://example.com
 
+<img width="427" height="347" alt="image" src="https://github.com/user-attachments/assets/1856945d-162d-4727-babf-0a86a716355d" />
 
 
